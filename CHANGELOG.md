@@ -1,3 +1,12 @@
+## 1.1.4 (2026-11-28)
+
+### Dependency updates
+
+- update dependency gradle to v9.9.3 (#12) ([9f636](https://github.com/tomasbjerre/include-virtual-gradle-plugin/commit/9f63604cb5c9752) renovate[bot])  
+- update dependency gradle to v9.9.2 (#11) ([fe6b6](https://github.com/tomasbjerre/include-virtual-gradle-plugin/commit/fe6b63cccbdffb9) renovate[bot])  
+- update dependency gradle to v9.9.1 (#10) ([d71c1](https://github.com/tomasbjerre/include-virtual-gradle-plugin/commit/d71c123ac2f26f3) renovate[bot])  
+- update dependency gradle to v9.9.0 (#9) ([b5ee7](https://github.com/tomasbjerre/include-virtual-gradle-plugin/commit/b5ee79ad3c0f2d0) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#8) ([337e8](https://github.com/tomasbjerre/include-virtual-gradle-plugin/commit/337e883208b49ab) renovate[bot])  
 ## 1.1.3 (2026-10-20)
 
 ### Dependency updates
